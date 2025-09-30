@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BMICalculator">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BMI CALCULATOR"
+        android:textSize="20dp"
+        android:layout_marginTop="150dp"
+        android:layout_marginLeft="100dp"
+        android:textColor="@color/indigo"
+        tools:layout_editor_absoluteX="123dp"
+        tools:layout_editor_absoluteY="101dp" />
+
+
+
+
+
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/roundercorner"
+        >
+        <Button
+            android:id="@+id/calculate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculate"
+            android:clickable="true"
+            android:background="@drawable/rollcorner"
+            android:textColor="@color/white"
+            android:layout_marginTop="220dp"
+            android:layout_marginLeft="140dp"
+
+            tools:layout_editor_absoluteX="144dp"
+            tools:layout_editor_absoluteY="383dp" />
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter your Height(m):"
+            android:layout_marginTop="140dp"
+            android:layout_marginLeft="20dp"
+            android:textColor="@color/black"
+            tools:layout_editor_absoluteX="37dp"
+            tools:layout_editor_absoluteY="309dp" />
+
+        <EditText
+            android:id="@+id/heightInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Height"
+            android:textColor="@color/black"
+            android:layout_marginTop="130dp"
+            android:layout_marginLeft="170dp"
+            android:inputType="numberDecimal"
+            tools:layout_editor_absoluteX="185dp"
+            tools:layout_editor_absoluteY="293dp" />
+
+        <EditText
+            android:id="@+id/weightInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:layout_marginTop="50dp"
+            android:layout_marginLeft="170dp"
+            android:hint="Weight"
+            android:textColor="@color/black"
+            android:inputType="numberDecimal"
+            tools:layout_editor_absoluteX="185dp"
+            tools:layout_editor_absoluteY="206dp" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter your Weight(kg):"
+            android:layout_marginTop="65dp"
+            android:textColor="@color/black"
+            android:layout_marginLeft="20dp"
+            tools:layout_editor_absoluteX="37dp"
+            tools:layout_editor_absoluteY="221dp" />
+
+        <EditText
+            android:id="@+id/bmiResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:text=""
+
+            android:textColor="@color/black"
+            android:editable="false"
+            android:clickable="false"
+            android:layout_marginTop="300dp"
+            android:layout_marginLeft="150dp"
+            android:inputType="numberDecimal"
+            tools:layout_editor_absoluteX="171dp"
+            tools:layout_editor_absoluteY="470dp" />
+
+
+
+
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your BMI:"
+            android:layout_marginTop="310dp"
+            android:layout_marginLeft="70dp"
+            android:textColor="@color/black"
+            tools:layout_editor_absoluteX="84dp"
+            tools:layout_editor_absoluteY="485dp" />
+
+
+        <TextView
+            android:id="@+id/category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="350dp"
+            android:textColor="@color/black"
+            android:layout_marginLeft="100dp"
+            android:text="BMI category appears here..."
+            tools:layout_editor_absoluteX="112dp"
+            tools:layout_editor_absoluteY="611dp" />
+    </RelativeLayout>
+
+
+
+    <TextView
+        android:id="@+id/prevvalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="590dp"
+        android:layout_marginLeft="100dp"
+        android:text=""
+        android:textColor="@color/black"
+        tools:layout_editor_absoluteX="112dp"
+        tools:layout_editor_absoluteY="611dp" />
+
+    <TextView
+        android:id="@+id/nextvalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="620dp"
+        android:layout_marginLeft="100dp"
+        android:text=""
+        android:textColor="@color/black"
+        tools:layout_editor_absoluteX="112dp"
+        tools:layout_editor_absoluteY="611dp" />
+    <TextView
+        android:id="@+id/prev"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Prev:"
+        android:textColor="@color/black"
+        android:layout_marginTop= "590dp"
+        android:layout_marginLeft="50dp"
+        tools:layout_editor_absoluteX="84dp"
+        tools:layout_editor_absoluteY="485dp" />
+
+    <TextView
+        android:id="@+id/next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next:"
+        android:textColor="@color/black"
+        android:layout_marginTop="620dp"
+        android:layout_marginLeft="50dp"
+        tools:layout_editor_absoluteX="84dp"
+        tools:layout_editor_absoluteY="485dp" />
+
+    <Button
+        android:id="@+id/toDiceRoller"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/roundercorner"
+        android:clickable="true"
+        android:textColor="@color/black"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="200dp"
+        android:text="Go to Dice Roller" />
+</RelativeLayout>

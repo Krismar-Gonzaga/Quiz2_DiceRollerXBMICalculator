@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Quiz2</string>
+
+    <string-array name="spinner_items">
+
+        <item> 1 Dice</item>
+        <item> 2 Dices</item>
+        <item> 3 Dices</item>
+        <item> 3 Dices</item>
+    </string-array>
+
+
+</resources>
